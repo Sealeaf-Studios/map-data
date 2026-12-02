@@ -1,0 +1,120 @@
+{
+ "schema": "osm-derived-map-database-manifest/1.0",
+ "snapshot_id": "osm-edinburgh-20261128-70bd0256",
+ "title": "Edinburgh, Scotland: OpenStreetMap derived map database (7 km frame, data of 2026-11-28)",
+ "data_date": "2026-11-28",
+ "licence": {
+  "name": "Open Database License (ODbL) v1.0",
+  "uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "attribution": "© OpenStreetMap contributors. Data available under the Open Database License: https://www.openstreetmap.org/copyright",
+ "notice": "This is a Derivative Database of OpenStreetMap, offered free under ODbL 1.0 section 4.6(a) to recipients of Produced Works (map prints and images) made from it. Use it under the ODbL and keep this notice and the licence link with any copy.",
+ "database_file": {
+  "name": "osm-edinburgh-20261128-70bd0256.json.gz",
+  "bytes": 5335334,
+  "sha256": "70bd025612deb758fa52408ca4292feb0846052e1484a0f994425e70ab0e6f83",
+  "format": "gzip-compressed UTF-8 JSON",
+  "crs": "EPSG:27700",
+  "row_format": [
+   "layer",
+   "osm_source_id",
+   "name",
+   "ref",
+   "geometry_wkb_hex"
+  ],
+  "geometry_encoding": "Well-Known Binary (hex) in EPSG:27700, metres"
+ },
+ "source": {
+  "database": "OpenStreetMap",
+  "extract": "BBBike.org city extract",
+  "url": "https://download.bbbike.org/osm/bbbike/Edinburgh/Edinburgh.osm.pbf",
+  "data_timestamp": "2026-11-28T00:00:00Z",
+  "retrieved": "2026-11-29T09:25:16.309171+00:00",
+  "input_sha256": "c8d8a00e31c912199750f66d13bf7d99fc4b0f82616ebf22ef93d676a1d688e2",
+  "availability_note": "BBBike updates the city extract. This offer provides the entire derived database independently of that rolling URL."
+ },
+ "spatial": {
+  "crs": "EPSG:27700",
+  "frame_bounds": [
+   322392.6286410757,
+   669882.3258635174,
+   329392.6286410757,
+   678130.3878790212
+  ],
+  "frame_width_m": 7000.0,
+  "buffered_query_wgs84": [
+   -3.2496802140581034,
+   55.913461502507516,
+   -3.127191914442139,
+   55.993201885241355
+  ],
+  "city_centre": {
+   "name": "Edinburgh",
+   "lat": 55.9533456,
+   "lon": -3.1883749,
+   "source": "OSM node/17898859"
+  }
+ },
+ "content": {
+  "rows": 43730,
+  "layers": {
+   "minor": 739,
+   "park": 32054,
+   "primary": 615,
+   "residential": 3121,
+   "secondary": 113,
+   "service": 6110,
+   "tertiary": 790,
+   "water_area": 178,
+   "water_line": 10
+  },
+  "top_level_keys": {
+   "identity": "Processing identity recorded when the database was built: a schema label plus input hashes or frame bounds.",
+   "source": "URL of the OpenStreetMap extract the database was made from.",
+   "source_timestamp": "OpenStreetMap data timestamp of that extract.",
+   "retrieved": "When the extract was downloaded.",
+   "sources": "Additional regional extracts used (empty for these databases).",
+   "buffered_coverage_verified": "True when the extract was checked to cover the whole buffered frame.",
+   "input_sha256": "SHA-256 of the downloaded extract.",
+   "location": "Public OpenStreetMap place node used as the city centre: name, region, country, lat, lon and node ID.",
+   "crs": "Coordinate reference system of all geometry, as an EPSG code.",
+   "bounds": "Map frame rectangle [min_x, min_y, max_x, max_y] in the coordinate reference system (metres).",
+   "buffered_query_wgs84": "Source query rectangle [min_lon, min_lat, max_lon, max_lat] in WGS84: the frame plus buffer_m.",
+   "buffer_m": "Buffer in metres added around the frame when reading the source extract.",
+   "counts": "Number of rows in each layer.",
+   "diagnostics": "Processing counters, for example duplicate parts removed.",
+   "rows": "Feature records: [layer, osm_source_id, name, ref, geometry_wkb_hex]. See README.txt.",
+   "coastline": "How tidal water was handled: method, OpenStreetMap coastline way IDs used, and the number and area of water faces.",
+   "project": "Internal production project code.",
+   "display_name": "City name as printed on the map.",
+   "bridge_tags": "OpenStreetMap tags (bridge, layer, highway, name and similar) for road ways that cross mapped water, keyed by OpenStreetMap way ID. Entries with no matching row refer to ways outside this frame, carried over from a larger processing area, and can be ignored.",
+   "refinement_parent_sha256": "SHA-256 of the earlier processing state this database was refined from."
+  },
+  "non_osm_content": "None. Layer names, the generic label for assembled tidal water and the processing records are descriptive."
+ },
+ "modifications": [
+  "Selected OpenStreetMap ways and areas tagged highway, waterway, natural, water, leisure or landuse.",
+  "Reprojected from WGS84 to EPSG:27700.",
+  "Clipped to the map frame rectangle (source read with a 250 m buffer).",
+  "Repaired invalid geometries and removed exact duplicate parts.",
+  "Classified features into map layers (road classes, parks, water lines and water areas).",
+  "Assembled 2 tidal-water face(s) from OpenStreetMap coastline ways.",
+  "Included water-area polygons from OpenStreetMap multipolygon relations.",
+  "Recorded OpenStreetMap bridge and layer tags for road ways that cross mapped water.",
+  "No data from sources other than OpenStreetMap was added."
+ ],
+ "provenance": {
+  "earlier_processing_states_sha256": [
+   "104c9db24b3b9b66622f9ff6924bb1ab93ba2336fdef1fa4eed00b72c2ac8ecc"
+  ],
+  "note": "These hashes identify earlier processing states recorded inside the database. The database is complete on its own; earlier states are not part of this offer."
+ },
+ "editions": [
+  {
+   "edition": "City Maps Signature, Edinburgh",
+   "note": "Every print size of this edition is fitted inside this database's frame."
+  }
+ ],
+ "personal_data": "None.",
+ "external_dependencies": "None. Reading the database needs only gzip, JSON and a Well-Known Binary geometry reader; the coordinate reference system is identified by its EPSG code."
+}

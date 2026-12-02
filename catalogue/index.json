@@ -1,0 +1,119 @@
+{
+ "schema": "osm-derived-map-database-catalogue/1.0",
+ "repository": "https://github.com/Sealeaf-Studios/map-data",
+ "release_tag": "osm-data-2026-11-28",
+ "release_url": "https://github.com/Sealeaf-Studios/map-data/releases/tag/osm-data-2026-11-28",
+ "checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt",
+ "licence": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "attribution": "© OpenStreetMap contributors · https://www.openstreetmap.org/copyright",
+ "snapshots": [
+  {
+   "snapshot_id": "osm-london-20261128-a547f8aa",
+   "place": "London, England",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:27700",
+   "editions": [
+    "City Maps Signature, London"
+   ],
+   "bundle": "osm-london-20261128-a547f8aa.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/osm-london-20261128-a547f8aa.zip",
+   "bundle_bytes": 2900683,
+   "bundle_sha256": "01d04f8418277de4eb47fd2f8ea8b20da8ca8ff0ee8f4a594640a63b0e233e7a",
+   "database_file": "osm-london-20261128-a547f8aa.json.gz",
+   "database_path_in_bundle": "osm-london-20261128-a547f8aa/osm-london-20261128-a547f8aa.json.gz",
+   "database_bytes": 2895881,
+   "database_sha256": "a547f8aa0f5eacbf8f64236c83df1f8711f02ad0bffca5f9613d3a4aa7a95b22",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-london-20261128-a547f8aa/MANIFEST.json"
+  },
+  {
+   "snapshot_id": "osm-paris-20261128-15813c0c",
+   "place": "Paris, France",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32631",
+   "editions": [
+    "City Maps Signature, Paris"
+   ],
+   "bundle": "osm-paris-20261128-15813c0c.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/osm-paris-20261128-15813c0c.zip",
+   "bundle_bytes": 1851049,
+   "bundle_sha256": "3c370492227ccbb09f0c9cee1ec62884988ba84426fa170dd5bba4fe860ecad3",
+   "database_file": "osm-paris-20261128-15813c0c.json.gz",
+   "database_path_in_bundle": "osm-paris-20261128-15813c0c/osm-paris-20261128-15813c0c.json.gz",
+   "database_bytes": 1846252,
+   "database_sha256": "15813c0c0378aea1d1f76fe4ac8b144f247b9291f8efe668c1d6d63b948bc424",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-paris-20261128-15813c0c/MANIFEST.json"
+  },
+  {
+   "snapshot_id": "osm-new-york-20261128-b59d2948",
+   "place": "New York, United States",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32618",
+   "editions": [
+    "City Maps Signature, New York"
+   ],
+   "bundle": "osm-new-york-20261128-b59d2948.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/osm-new-york-20261128-b59d2948.zip",
+   "bundle_bytes": 3221076,
+   "bundle_sha256": "583adc573f0941316241257126f00adfccd987c7f4da6a0a6fed65e296fe6a93",
+   "database_file": "osm-new-york-20261128-b59d2948.json.gz",
+   "database_path_in_bundle": "osm-new-york-20261128-b59d2948/osm-new-york-20261128-b59d2948.json.gz",
+   "database_bytes": 3216173,
+   "database_sha256": "b59d2948c7222f2bef83600cde1d2f6decf587dd718bfda1ad1fe7b04e43a1cb",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-new-york-20261128-b59d2948/MANIFEST.json"
+  },
+  {
+   "snapshot_id": "osm-edinburgh-20261128-70bd0256",
+   "place": "Edinburgh, Scotland",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:27700",
+   "editions": [
+    "City Maps Signature, Edinburgh"
+   ],
+   "bundle": "osm-edinburgh-20261128-70bd0256.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/osm-edinburgh-20261128-70bd0256.zip",
+   "bundle_bytes": 5340107,
+   "bundle_sha256": "0c9a7d4323ada963e21662c55c4bb19927cf6a4fdc8b3f29cdcd170203495c6a",
+   "database_file": "osm-edinburgh-20261128-70bd0256.json.gz",
+   "database_path_in_bundle": "osm-edinburgh-20261128-70bd0256/osm-edinburgh-20261128-70bd0256.json.gz",
+   "database_bytes": 5335334,
+   "database_sha256": "70bd025612deb758fa52408ca4292feb0846052e1484a0f994425e70ab0e6f83",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-edinburgh-20261128-70bd0256/MANIFEST.json"
+  },
+  {
+   "snapshot_id": "osm-manchester-20261128-d5fcbd8a",
+   "place": "Manchester, England",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:27700",
+   "editions": [
+    "City Maps Signature, Manchester"
+   ],
+   "bundle": "osm-manchester-20261128-d5fcbd8a.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/osm-manchester-20261128-d5fcbd8a.zip",
+   "bundle_bytes": 2096251,
+   "bundle_sha256": "893143946413bdbbb7dd305da0d8e0b510266a07bbb1cbb5e5d121dd6f43802e",
+   "database_file": "osm-manchester-20261128-d5fcbd8a.json.gz",
+   "database_path_in_bundle": "osm-manchester-20261128-d5fcbd8a/osm-manchester-20261128-d5fcbd8a.json.gz",
+   "database_bytes": 2091433,
+   "database_sha256": "d5fcbd8a2caa8abedfd3c99960a1398d7b6418d158530cc101bcc7c5d46e05f9",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-manchester-20261128-d5fcbd8a/MANIFEST.json"
+  },
+  {
+   "snapshot_id": "osm-liverpool-20261128-5078376b",
+   "place": "Liverpool, England",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:27700",
+   "editions": [
+    "City Maps Signature, Liverpool"
+   ],
+   "bundle": "osm-liverpool-20261128-5078376b.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/osm-liverpool-20261128-5078376b.zip",
+   "bundle_bytes": 1471162,
+   "bundle_sha256": "b34de36ae26da1aacc20b63e29e88c302f34d4d6172a1de8cff451ab864c78a8",
+   "database_file": "osm-liverpool-20261128-5078376b.json.gz",
+   "database_path_in_bundle": "osm-liverpool-20261128-5078376b/osm-liverpool-20261128-5078376b.json.gz",
+   "database_bytes": 1466379,
+   "database_sha256": "5078376b064a6314f089f8b4814ca6b7b7d257720b2249859ed019e7f676b331",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-liverpool-20261128-5078376b/MANIFEST.json"
+  }
+ ]
+}

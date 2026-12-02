@@ -1,0 +1,124 @@
+{
+ "schema": "osm-derived-map-database-manifest/1.0",
+ "snapshot_id": "osm-new-york-20261128-b59d2948",
+ "title": "New York, United States: OpenStreetMap derived map database (10 km frame, data of 2026-11-28)",
+ "data_date": "2026-11-28",
+ "licence": {
+  "name": "Open Database License (ODbL) v1.0",
+  "uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "attribution": "© OpenStreetMap contributors. Data available under the Open Database License: https://www.openstreetmap.org/copyright",
+ "notice": "This is a Derivative Database of OpenStreetMap, offered free under ODbL 1.0 section 4.6(a) to recipients of Produced Works (map prints and images) made from it. Use it under the ODbL and keep this notice and the licence link with any copy.",
+ "database_file": {
+  "name": "osm-new-york-20261128-b59d2948.json.gz",
+  "bytes": 3216173,
+  "sha256": "b59d2948c7222f2bef83600cde1d2f6decf587dd718bfda1ad1fe7b04e43a1cb",
+  "format": "gzip-compressed UTF-8 JSON",
+  "crs": "EPSG:32618",
+  "row_format": [
+   "layer",
+   "osm_source_id",
+   "name",
+   "ref",
+   "geometry_wkb_hex"
+  ],
+  "geometry_encoding": "Well-Known Binary (hex) in EPSG:32618, metres"
+ },
+ "source": {
+  "database": "OpenStreetMap",
+  "extract": "BBBike.org city extract",
+  "url": "https://download.bbbike.org/osm/bbbike/NewYork/NewYork.osm.pbf",
+  "data_timestamp": "2026-11-28T00:00:00Z",
+  "retrieved": "2026-11-29T09:25:14.950376+00:00",
+  "input_sha256": "34af55efc7ffae5039485e00efca788d8959ee2b4c2267173778a5d3fc240541",
+  "availability_note": "BBBike updates the city extract. This offer provides the entire derived database independently of that rolling URL."
+ },
+ "spatial": {
+  "crs": "EPSG:32618",
+  "frame_bounds": [
+   578958.1787429522,
+   4501451.529480192,
+   588958.1787429522,
+   4513234.475216626
+  ],
+  "frame_width_m": 10000.0,
+  "buffered_query_wgs84": [
+   -74.06893234263949,
+   40.656858738224585,
+   -73.9429946066407,
+   40.76856554242261
+  ],
+  "city_centre": {
+   "name": "New York",
+   "lat": 40.7127281,
+   "lon": -74.0060152,
+   "source": "OSM node/61785451"
+  }
+ },
+ "content": {
+  "rows": 25984,
+  "layers": {
+   "minor": 2519,
+   "motorway": 829,
+   "park": 6134,
+   "primary": 1950,
+   "residential": 4264,
+   "secondary": 2495,
+   "service": 6098,
+   "tertiary": 991,
+   "trunk": 397,
+   "water_area": 288,
+   "water_line": 19
+  },
+  "top_level_keys": {
+   "identity": "Processing identity recorded when the database was built: a schema label plus input hashes or frame bounds.",
+   "source": "URL of the OpenStreetMap extract the database was made from.",
+   "source_timestamp": "OpenStreetMap data timestamp of that extract.",
+   "retrieved": "When the extract was downloaded.",
+   "sources": "Additional regional extracts used (empty for these databases).",
+   "buffered_coverage_verified": "True when the extract was checked to cover the whole buffered frame.",
+   "input_sha256": "SHA-256 of the downloaded extract.",
+   "location": "Public OpenStreetMap place node used as the city centre: name, region, country, lat, lon and node ID.",
+   "crs": "Coordinate reference system of all geometry, as an EPSG code.",
+   "bounds": "Map frame rectangle [min_x, min_y, max_x, max_y] in the coordinate reference system (metres).",
+   "buffered_query_wgs84": "Source query rectangle [min_lon, min_lat, max_lon, max_lat] in WGS84: the frame plus buffer_m.",
+   "buffer_m": "Buffer in metres added around the frame when reading the source extract.",
+   "counts": "Number of rows in each layer.",
+   "diagnostics": "Processing counters, for example duplicate parts removed.",
+   "rows": "Feature records: [layer, osm_source_id, name, ref, geometry_wkb_hex]. See README.txt.",
+   "coastline": "How tidal water was handled: method, OpenStreetMap coastline way IDs used, and the number and area of water faces.",
+   "project": "Internal production project code.",
+   "display_name": "City name as printed on the map.",
+   "bridge_tags": "OpenStreetMap tags (bridge, layer, highway, name and similar) for road ways that cross mapped water, keyed by OpenStreetMap way ID. Entries with no matching row refer to ways outside this frame, carried over from a larger processing area, and can be ignored.",
+   "refinement_parent_sha256": "SHA-256 of the earlier processing state this database was refined from.",
+   "area_recovery": "Record of one OpenStreetMap area repaired into a valid polygon: source IDs and tags, validity message, method and resulting areas."
+  },
+  "non_osm_content": "None. Layer names, the generic label for assembled tidal water and the processing records are descriptive."
+ },
+ "modifications": [
+  "Selected OpenStreetMap ways and areas tagged highway, waterway, natural, water, leisure or landuse.",
+  "Reprojected from WGS84 to EPSG:32618.",
+  "Clipped to the map frame rectangle (source read with a 250 m buffer).",
+  "Repaired invalid geometries and removed exact duplicate parts.",
+  "Classified features into map layers (road classes, parks, water lines and water areas).",
+  "Assembled 1 tidal-water face(s) from OpenStreetMap coastline ways.",
+  "Repaired one OpenStreetMap area that could not be assembled as a valid polygon (see area_recovery).",
+  "Included water-area polygons from OpenStreetMap multipolygon relations.",
+  "Recorded OpenStreetMap bridge and layer tags for road ways that cross mapped water.",
+  "No data from sources other than OpenStreetMap was added."
+ ],
+ "provenance": {
+  "earlier_processing_states_sha256": [
+   "576503b459aa0dbe7f8dc46c230469166a292f3488299488597fc51c0f21d556"
+  ],
+  "note": "These hashes identify earlier processing states recorded inside the database. The database is complete on its own; earlier states are not part of this offer."
+ },
+ "editions": [
+  {
+   "edition": "City Maps Signature, New York",
+   "note": "Every print size of this edition is fitted inside this database's frame."
+  }
+ ],
+ "personal_data": "None.",
+ "external_dependencies": "None. Reading the database needs only gzip, JSON and a Well-Known Binary geometry reader; the coordinate reference system is identified by its EPSG code."
+}

@@ -1,0 +1,122 @@
+{
+ "schema": "osm-derived-map-database-manifest/1.0",
+ "snapshot_id": "osm-manchester-20261128-d5fcbd8a",
+ "title": "Manchester, England: OpenStreetMap derived map database (5 km frame, data of 2026-11-28)",
+ "data_date": "2026-11-28",
+ "licence": {
+  "name": "Open Database License (ODbL) v1.0",
+  "uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "attribution": "© OpenStreetMap contributors. Data available under the Open Database License: https://www.openstreetmap.org/copyright",
+ "notice": "This is a Derivative Database of OpenStreetMap, offered free under ODbL 1.0 section 4.6(a) to recipients of Produced Works (map prints and images) made from it. Use it under the ODbL and keep this notice and the licence link with any copy.",
+ "database_file": {
+  "name": "osm-manchester-20261128-d5fcbd8a.json.gz",
+  "bytes": 2091433,
+  "sha256": "d5fcbd8a2caa8abedfd3c99960a1398d7b6418d158530cc101bcc7c5d46e05f9",
+  "format": "gzip-compressed UTF-8 JSON",
+  "crs": "EPSG:27700",
+  "row_format": [
+   "layer",
+   "osm_source_id",
+   "name",
+   "ref",
+   "geometry_wkb_hex"
+  ],
+  "geometry_encoding": "Well-Known Binary (hex) in EPSG:27700, metres"
+ },
+ "source": {
+  "database": "OpenStreetMap",
+  "extract": "BBBike.org city extract",
+  "url": "https://download.bbbike.org/osm/bbbike/Manchester/Manchester.osm.pbf",
+  "data_timestamp": "2026-11-28T00:00:00Z",
+  "retrieved": "2026-11-29T16:45:08.697140+00:00",
+  "input_sha256": "03fc68fd154aa09a694121d286f7015e0327429a64f65302135e99842c90dbb4",
+  "availability_note": "BBBike updates the city extract. This offer provides the entire derived database independently of that rolling URL."
+ },
+ "spatial": {
+  "crs": "EPSG:27700",
+  "frame_bounds": [
+   381330.0390357277,
+   395167.3193967996,
+   386330.0390357277,
+   401058.79226501664
+  ],
+  "frame_width_m": 5000.0,
+  "buffered_query_wgs84": [
+   -2.2867447528138456,
+   53.45067255768853,
+   -2.203540867053766,
+   53.50829150857966
+  ],
+  "city_centre": {
+   "name": "Manchester",
+   "lat": 53.4794892,
+   "lon": -2.2451148,
+   "source": "OSM node/294001443"
+  }
+ },
+ "content": {
+  "rows": 23372,
+  "layers": {
+   "minor": 1410,
+   "motorway": 78,
+   "park": 8172,
+   "primary": 502,
+   "residential": 3094,
+   "secondary": 210,
+   "service": 8281,
+   "tertiary": 432,
+   "trunk": 951,
+   "water_area": 77,
+   "water_line": 165
+  },
+  "top_level_keys": {
+   "identity": "Processing identity recorded when the database was built: a schema label plus input hashes or frame bounds.",
+   "source": "URL of the OpenStreetMap extract the database was made from.",
+   "source_timestamp": "OpenStreetMap data timestamp of that extract.",
+   "retrieved": "When the extract was downloaded.",
+   "sources": "Additional regional extracts used (empty for these databases).",
+   "buffered_coverage_verified": "True when the extract was checked to cover the whole buffered frame.",
+   "input_sha256": "SHA-256 of the downloaded extract.",
+   "location": "Public OpenStreetMap place node used as the city centre: name, region, country, lat, lon and node ID.",
+   "crs": "Coordinate reference system of all geometry, as an EPSG code.",
+   "bounds": "Map frame rectangle [min_x, min_y, max_x, max_y] in the coordinate reference system (metres).",
+   "buffered_query_wgs84": "Source query rectangle [min_lon, min_lat, max_lon, max_lat] in WGS84: the frame plus buffer_m.",
+   "buffer_m": "Buffer in metres added around the frame when reading the source extract.",
+   "counts": "Number of rows in each layer.",
+   "diagnostics": "Processing counters, for example duplicate parts removed.",
+   "rows": "Feature records: [layer, osm_source_id, name, ref, geometry_wkb_hex]. See README.txt.",
+   "coastline": "How tidal water was handled: method, OpenStreetMap coastline way IDs used, and the number and area of water faces.",
+   "project": "Internal production project code.",
+   "display_name": "City name as printed on the map.",
+   "bridge_tags": "OpenStreetMap tags (bridge, layer, highway, name and similar) for road ways that cross mapped water, keyed by OpenStreetMap way ID. Entries with no matching row refer to ways outside this frame, carried over from a larger processing area, and can be ignored.",
+   "refinement_parent_sha256": "SHA-256 of the earlier processing state this database was refined from.",
+   "nested_parent_sha256": "SHA-256 of the larger processing state this frame was taken from."
+  },
+  "non_osm_content": "None. Layer names, the generic label for assembled tidal water and the processing records are descriptive."
+ },
+ "modifications": [
+  "Selected OpenStreetMap ways and areas tagged highway, waterway, natural, water, leisure or landuse.",
+  "Reprojected from WGS84 to EPSG:27700.",
+  "Clipped to the map frame rectangle (source read with a 250 m buffer).",
+  "Repaired invalid geometries and removed exact duplicate parts.",
+  "Classified features into map layers (road classes, parks, water lines and water areas).",
+  "Included water-area polygons from OpenStreetMap multipolygon relations.",
+  "Recorded OpenStreetMap bridge and layer tags for road ways that cross mapped water.",
+  "No data from sources other than OpenStreetMap was added."
+ ],
+ "provenance": {
+  "earlier_processing_states_sha256": [
+   "b0d0c3f4c2df906a606106ac46497459b1a64e3f99cd43c4d93b4dae79cf9280"
+  ],
+  "note": "These hashes identify earlier processing states recorded inside the database. The database is complete on its own; earlier states are not part of this offer."
+ },
+ "editions": [
+  {
+   "edition": "City Maps Signature, Manchester",
+   "note": "Every print size of this edition is fitted inside this database's frame."
+  }
+ ],
+ "personal_data": "None.",
+ "external_dependencies": "None. Reading the database needs only gzip, JSON and a Well-Known Binary geometry reader; the coordinate reference system is identified by its EPSG code."
+}
