@@ -1,0 +1,122 @@
+{
+ "schema": "osm-derived-map-database-manifest/1.0",
+ "snapshot_id": "osm-whitby-20261128-469aa2e6",
+ "title": "Whitby, England: OpenStreetMap derived map database (2 km frame, data of 2026-11-28)",
+ "data_date": "2026-11-28",
+ "licence": {
+  "name": "Open Database License (ODbL) v1.0",
+  "uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "attribution": "© OpenStreetMap contributors. Data available under the Open Database License: https://www.openstreetmap.org/copyright",
+ "notice": "This is a Derivative Database of OpenStreetMap, offered free under ODbL 1.0 section 4.6(a) to recipients of Produced Works (map prints and images) made from it. Use it under the ODbL and keep this notice and the licence link with any copy.",
+ "database_file": {
+  "name": "osm-whitby-20261128-469aa2e6.json.gz",
+  "bytes": 69065,
+  "sha256": "469aa2e6d9ed713b4ebc710bcb79899a538e2a04bdbe6b104b81f4787721aaef",
+  "format": "gzip-compressed UTF-8 JSON",
+  "crs": "EPSG:27700",
+  "row_format": [
+   "layer",
+   "osm_source_id",
+   "name",
+   "ref",
+   "geometry_wkb_hex"
+  ],
+  "geometry_encoding": "Well-Known Binary (hex) in EPSG:27700, metres"
+ },
+ "source": {
+  "database": "OpenStreetMap",
+  "extract": "Geofabrik regional extract",
+  "url": "https://download.geofabrik.de/europe/united-kingdom/england/north-yorkshire-latest.osm.pbf",
+  "data_timestamp": "2026-11-28T21:20:38Z",
+  "retrieved": "2026-11-29T09:25:49.472341+00:00",
+  "input_sha256": "38a7bb514539ea39d9d4bf4ef556d76410f9f61e1b31fb086f340ef4b5132b70",
+  "availability_note": "Geofabrik replaces this extract daily. This offer provides the entire derived database independently of that rolling URL."
+ },
+ "spatial": {
+  "crs": "EPSG:27700",
+  "frame_bounds": [
+   488913.2979779117,
+   509847.86601453,
+   490913.2979779117,
+   512204.45516181685
+  ],
+  "frame_width_m": 2000.0,
+  "buffered_query_wgs84": [
+   -0.6333029824192815,
+   54.47356534246083,
+   -0.5938566376181975,
+   54.49967215497753
+  ],
+  "city_centre": {
+   "name": "Whitby",
+   "lat": 54.4866202,
+   "lon": -0.6135859,
+   "source": "OSM node/20923539"
+  }
+ },
+ "content": {
+  "rows": 590,
+  "layers": {
+   "minor": 52,
+   "park": 20,
+   "primary": 31,
+   "residential": 207,
+   "secondary": 2,
+   "service": 221,
+   "tertiary": 31,
+   "trunk": 21,
+   "water_area": 3,
+   "water_line": 2
+  },
+  "top_level_keys": {
+   "identity": "Processing identity recorded when the database was built: a schema label plus input hashes or frame bounds.",
+   "source": "URL of the OpenStreetMap extract the database was made from.",
+   "source_timestamp": "OpenStreetMap data timestamp of that extract.",
+   "retrieved": "When the extract was downloaded.",
+   "sources": "Additional regional extracts used (empty for this database).",
+   "buffered_coverage_verified": "True when the extract was checked to cover the whole buffered frame.",
+   "input_sha256": "SHA-256 of the downloaded extract.",
+   "location": "Public OpenStreetMap place node used as the city centre: name, region, country, lat, lon and node ID.",
+   "crs": "Coordinate reference system of all geometry, as an EPSG code.",
+   "bounds": "Map frame rectangle [min_x, min_y, max_x, max_y] in the coordinate reference system (metres).",
+   "buffered_query_wgs84": "Source query rectangle [min_lon, min_lat, max_lon, max_lat] in WGS84: the frame plus buffer_m.",
+   "buffer_m": "Buffer in metres added around the frame when reading the source extract.",
+   "counts": "Number of rows in each layer.",
+   "diagnostics": "Processing counters, for example duplicate parts removed.",
+   "rows": "Feature records: [layer, osm_source_id, name, ref, geometry_wkb_hex]. See README.txt.",
+   "coastline": "How tidal water was handled: method, OpenStreetMap coastline way IDs used, the number and area of water faces, and the SHA-256 of the processing state the faces were taken from.",
+   "project": "Internal production project code.",
+   "display_name": "City name as printed on the map.",
+   "nested_parent_sha256": "SHA-256 of the larger processing state this frame was taken from.",
+   "bridge_tags": "OpenStreetMap tags (bridge, layer, highway, name and similar) for road ways that cross mapped water, keyed by OpenStreetMap way ID. Entries with no matching row refer to ways outside this frame, carried over from a larger processing area, and can be ignored.",
+   "refinement_parent_sha256": "SHA-256 of the earlier processing state this database was refined from."
+  },
+  "non_osm_content": "None. Layer names, the generic label for assembled tidal water and the processing records are descriptive."
+ },
+ "modifications": [
+  "Selected OpenStreetMap ways and areas tagged highway, waterway, natural, water, leisure or landuse.",
+  "Reprojected from WGS84 to EPSG:27700.",
+  "Clipped to the map frame rectangle (source read with a 250 m buffer).",
+  "Repaired invalid geometries and removed exact duplicate parts.",
+  "Classified features into map layers (road classes, parks, water lines and water areas).",
+  "Assembled 1 tidal-water face(s) from OpenStreetMap coastline ways.",
+  "Recorded OpenStreetMap bridge and layer tags for road ways that cross mapped water.",
+  "No data from sources other than OpenStreetMap was added."
+ ],
+ "provenance": {
+  "earlier_processing_states_sha256": [
+   "3911540649024d2ba8f06be38c90c54548465539bd0eb9f81f33260db5a256dc",
+   "cd366c6907282da59a1c91dd1c934cc352a2883502d9ec1ed515ee4ff326e114"
+  ],
+  "note": "These hashes identify earlier processing states recorded inside the database. The database is complete on its own; earlier states are not part of this offer."
+ },
+ "editions": [
+  {
+   "edition": "City Maps Signature, Whitby",
+   "note": "Every print size of this edition is fitted inside this database's frame."
+  }
+ ],
+ "personal_data": "None.",
+ "external_dependencies": "None. Reading the database needs only gzip, JSON and a Well-Known Binary geometry reader; the coordinate reference system is identified by its EPSG code."
+}

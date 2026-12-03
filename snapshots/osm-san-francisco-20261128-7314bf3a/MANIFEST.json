@@ -1,0 +1,123 @@
+{
+ "schema": "osm-derived-map-database-manifest/1.0",
+ "snapshot_id": "osm-san-francisco-20261128-7314bf3a",
+ "title": "San Francisco, United States: OpenStreetMap derived map database (7 km frame, data of 2026-11-28)",
+ "data_date": "2026-11-28",
+ "licence": {
+  "name": "Open Database License (ODbL) v1.0",
+  "uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "attribution": "© OpenStreetMap contributors. Data available under the Open Database License: https://www.openstreetmap.org/copyright",
+ "notice": "This is a Derivative Database of OpenStreetMap, offered free under ODbL 1.0 section 4.6(a) to recipients of Produced Works (map prints and images) made from it. Use it under the ODbL and keep this notice and the licence link with any copy.",
+ "database_file": {
+  "name": "osm-san-francisco-20261128-7314bf3a.json.gz",
+  "bytes": 997734,
+  "sha256": "7314bf3a6b9dd2faa74266e54d2837729942aaee6a395dc565244935692a6926",
+  "format": "gzip-compressed UTF-8 JSON",
+  "crs": "EPSG:32610",
+  "row_format": [
+   "layer",
+   "osm_source_id",
+   "name",
+   "ref",
+   "geometry_wkb_hex"
+  ],
+  "geometry_encoding": "Well-Known Binary (hex) in EPSG:32610, metres"
+ },
+ "source": {
+  "database": "OpenStreetMap",
+  "extract": "BBBike.org city extract",
+  "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+  "data_timestamp": "2026-11-28T00:00:00Z",
+  "retrieved": "2026-11-29T16:45:17.844854+00:00",
+  "input_sha256": "c0e4315b51086f3c9dad145d610d10614d95f501d0d561c420f5f6d6c09345ff",
+  "availability_note": "BBBike updates the city extract. This offer provides the entire derived database independently of that rolling URL."
+ },
+ "spatial": {
+  "crs": "EPSG:32610",
+  "frame_bounds": [
+   548667.8224281807,
+   4178327.7815711107,
+   555667.8224281807,
+   4186575.8435866144
+  ],
+  "frame_width_m": 7000.0,
+  "buffered_query_wgs84": [
+   -122.45039954276076,
+   37.748292611908475,
+   -122.36459525174588,
+   37.82756493417117
+  ],
+  "city_centre": {
+   "name": "San Francisco",
+   "lat": 37.7879363,
+   "lon": -122.4075201,
+   "source": "OSM node/26819236"
+  }
+ },
+ "content": {
+  "rows": 10805,
+  "layers": {
+   "minor": 388,
+   "motorway": 216,
+   "park": 512,
+   "primary": 596,
+   "residential": 2186,
+   "secondary": 1581,
+   "service": 3982,
+   "tertiary": 1176,
+   "trunk": 144,
+   "water_area": 22,
+   "water_line": 2
+  },
+  "top_level_keys": {
+   "identity": "Processing identity recorded when the database was built: a schema label plus input hashes or frame bounds.",
+   "source": "URL of the OpenStreetMap extract the database was made from.",
+   "source_timestamp": "OpenStreetMap data timestamp of that extract.",
+   "retrieved": "When the extract was downloaded.",
+   "sources": "Additional regional extracts used (empty for this database).",
+   "buffered_coverage_verified": "True when the extract was checked to cover the whole buffered frame.",
+   "input_sha256": "SHA-256 of the downloaded extract.",
+   "location": "Public OpenStreetMap place node used as the city centre: name, region, country, lat, lon and node ID.",
+   "crs": "Coordinate reference system of all geometry, as an EPSG code.",
+   "bounds": "Map frame rectangle [min_x, min_y, max_x, max_y] in the coordinate reference system (metres).",
+   "buffered_query_wgs84": "Source query rectangle [min_lon, min_lat, max_lon, max_lat] in WGS84: the frame plus buffer_m.",
+   "buffer_m": "Buffer in metres added around the frame when reading the source extract.",
+   "counts": "Number of rows in each layer.",
+   "diagnostics": "Processing counters, for example duplicate parts removed.",
+   "rows": "Feature records: [layer, osm_source_id, name, ref, geometry_wkb_hex]. See README.txt.",
+   "coastline": "How tidal water was handled: method, OpenStreetMap coastline way IDs used, the number and area of water faces, and the SHA-256 of the processing state the faces were taken from.",
+   "project": "Internal production project code.",
+   "display_name": "City name as printed on the map.",
+   "bridge_tags": "OpenStreetMap tags (bridge, layer, highway, name and similar) for road ways that cross mapped water, keyed by OpenStreetMap way ID. Entries with no matching row refer to ways outside this frame, carried over from a larger processing area, and can be ignored.",
+   "refinement_parent_sha256": "SHA-256 of the earlier processing state this database was refined from.",
+   "nested_parent_sha256": "SHA-256 of the larger processing state this frame was taken from."
+  },
+  "non_osm_content": "None. Layer names, the generic label for assembled tidal water and the processing records are descriptive."
+ },
+ "modifications": [
+  "Selected OpenStreetMap ways and areas tagged highway, waterway, natural, water, leisure or landuse.",
+  "Reprojected from WGS84 to EPSG:32610.",
+  "Clipped to the map frame rectangle (source read with a 250 m buffer).",
+  "Repaired invalid geometries and removed exact duplicate parts.",
+  "Classified features into map layers (road classes, parks, water lines and water areas).",
+  "Assembled 2 tidal-water face(s) from OpenStreetMap coastline ways.",
+  "Included water-area polygons from OpenStreetMap multipolygon relations.",
+  "Recorded OpenStreetMap bridge and layer tags for road ways that cross mapped water.",
+  "No data from sources other than OpenStreetMap was added."
+ ],
+ "provenance": {
+  "earlier_processing_states_sha256": [
+   "1fccd1c057129397eff8e180048a5673ac83d99ea57ff85d775674e46fb3befe"
+  ],
+  "note": "These hashes identify earlier processing states recorded inside the database. The database is complete on its own; earlier states are not part of this offer."
+ },
+ "editions": [
+  {
+   "edition": "City Maps Signature, San Francisco",
+   "note": "Every print size of this edition is fitted inside this database's frame."
+  }
+ ],
+ "personal_data": "None.",
+ "external_dependencies": "None. Reading the database needs only gzip, JSON and a Well-Known Binary geometry reader; the coordinate reference system is identified by its EPSG code."
+}

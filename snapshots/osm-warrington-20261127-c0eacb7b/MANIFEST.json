@@ -1,0 +1,128 @@
+{
+ "schema": "osm-derived-map-database-manifest/1.0",
+ "snapshot_id": "osm-warrington-20261127-c0eacb7b",
+ "title": "Warrington, England: OpenStreetMap derived map database (6 km frame, data of 2026-11-27)",
+ "data_date": "2026-11-27",
+ "licence": {
+  "name": "Open Database License (ODbL) v1.0",
+  "uri": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "attribution": "© OpenStreetMap contributors. Data available under the Open Database License: https://www.openstreetmap.org/copyright",
+ "notice": "This is a Derivative Database of OpenStreetMap, offered free under ODbL 1.0 section 4.6(a) to recipients of Produced Works (map prints and images) made from it. Use it under the ODbL and keep this notice and the licence link with any copy.",
+ "database_file": {
+  "name": "osm-warrington-20261127-c0eacb7b.json.gz",
+  "bytes": 1016502,
+  "sha256": "c0eacb7b82f937d8d6944f2271de1b3d621c2a965fc978bbd6728efa887ad099",
+  "format": "gzip-compressed UTF-8 JSON",
+  "crs": "EPSG:27700",
+  "row_format": [
+   "layer",
+   "osm_source_id",
+   "name",
+   "ref",
+   "geometry_wkb_hex"
+  ],
+  "geometry_encoding": "Well-Known Binary (hex) in EPSG:27700, metres"
+ },
+ "source": {
+  "database": "OpenStreetMap",
+  "extract": "Geofabrik regional extracts (Cheshire and Merseyside)",
+  "url": "https://download.geofabrik.de/europe/united-kingdom/england.html",
+  "extracts": [
+   {
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/cheshire-latest.osm.pbf",
+    "sha256": "b2577dfc3e728798f1724f5874e66ec4648dcd7c4e4d9f20ea21f60d56d30a5e",
+    "region": "cheshire"
+   },
+   {
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside-latest.osm.pbf",
+    "sha256": "cc3b7753074bbb0a2ad5eb4c81b5300113ef9cc1164b02e2b4d36992eb2bc9e7",
+    "region": "merseyside"
+   }
+  ],
+  "data_timestamp": "2026-11-27T21:21:21Z",
+  "retrieved": "2026-11-29T00:16:29.216599+00:00",
+  "input_sha256": "bf58550d0d90d214b864aef6853a37a9956a7778a0f7e4fcde4207d20fa98725",
+  "availability_note": "Geofabrik replaces these extracts daily. This offer provides the entire derived database independently of those rolling URLs."
+ },
+ "spatial": {
+  "crs": "EPSG:27700",
+  "frame_bounds": [
+   357571.8249432389,
+   384753.2909160827,
+   363571.8249432389,
+   391823.0583579432
+  ],
+  "frame_width_m": 6000.0,
+  "buffered_query_wgs84": [
+   -2.643695999176003,
+   53.35567770493821,
+   -2.5450177386409525,
+   53.42420209375613
+  ],
+  "city_centre": {
+   "name": "Warrington",
+   "lat": 53.3899497,
+   "lon": -2.5943178,
+   "source": "OSM node/17409843"
+  }
+ },
+ "content": {
+  "rows": 9515,
+  "layers": {
+   "minor": 624,
+   "motorway": 18,
+   "park": 106,
+   "primary": 288,
+   "residential": 3065,
+   "secondary": 22,
+   "service": 4306,
+   "tertiary": 513,
+   "trunk": 421,
+   "water_area": 121,
+   "water_line": 31
+  },
+  "top_level_keys": {
+   "identity": "Processing identity recorded when the database was built: a schema label plus input hashes or frame bounds.",
+   "source": "Index page of the extract provider; the extracts actually used are listed in sources.",
+   "source_timestamp": "OpenStreetMap data timestamp of the extracts listed in sources.",
+   "retrieved": "When the last of the extracts listed in sources was downloaded.",
+   "sources": "Regional OpenStreetMap extracts the database was made from: URL, SHA-256, download time and duration, size, region name, and the boundary polygon URL and SHA-256.",
+   "buffered_coverage_verified": "True when the extracts listed in sources were checked to cover the whole buffered frame.",
+   "input_sha256": "SHA-256 identity of the combined input extracts listed in sources.",
+   "location": "Public OpenStreetMap place node used as the city centre: name, region, country, lat, lon and node ID.",
+   "crs": "Coordinate reference system of all geometry, as an EPSG code.",
+   "bounds": "Map frame rectangle [min_x, min_y, max_x, max_y] in the coordinate reference system (metres).",
+   "buffered_query_wgs84": "Source query rectangle [min_lon, min_lat, max_lon, max_lat] in WGS84: the frame plus buffer_m.",
+   "buffer_m": "Buffer in metres added around the frame when reading the source extracts.",
+   "counts": "Number of rows in each layer.",
+   "diagnostics": "Processing counters, for example duplicate parts removed.",
+   "rows": "Feature records: [layer, osm_source_id, name, ref, geometry_wkb_hex]. See README.txt.",
+   "coastline": "How tidal water was handled: method, OpenStreetMap coastline way IDs used, the number and area of water faces, and the SHA-256 of the processing state the faces were taken from."
+  },
+  "non_osm_content": "None. Layer names, the generic label for assembled tidal water and the processing records are descriptive."
+ },
+ "modifications": [
+  "Selected OpenStreetMap ways and areas tagged highway, waterway, natural, water, leisure or landuse.",
+  "Combined 2 adjacent regional extracts (see sources).",
+  "Reprojected from WGS84 to EPSG:27700.",
+  "Clipped to the map frame rectangle (source read with a 250 m buffer).",
+  "Repaired invalid geometries and removed exact duplicate parts.",
+  "Classified features into map layers (road classes, parks, water lines and water areas).",
+  "Assembled 2 tidal-water face(s) from OpenStreetMap coastline ways.",
+  "Included water-area polygons from OpenStreetMap multipolygon relations.",
+  "No data from sources other than OpenStreetMap was added."
+ ],
+ "provenance": {
+  "earlier_processing_states_sha256": [],
+  "note": "These hashes identify earlier processing states recorded inside the database. The database is complete on its own; earlier states are not part of this offer."
+ },
+ "editions": [
+  {
+   "edition": "City Maps Signature, Warrington",
+   "note": "Every print size of this edition is fitted inside this database's frame."
+  }
+ ],
+ "personal_data": "None.",
+ "external_dependencies": "None. Reading the database needs only gzip, JSON and a Well-Known Binary geometry reader; the coordinate reference system is identified by its EPSG code."
+}

@@ -1,11 +1,35 @@
 {
- "schema": "osm-derived-map-database-catalogue/1.0",
+ "schema": "osm-derived-map-database-catalogue/1.1",
  "repository": "https://github.com/Sealeaf-Studios/map-data",
  "release_tag": "osm-data-2026-11-28",
  "release_url": "https://github.com/Sealeaf-Studios/map-data/releases/tag/osm-data-2026-11-28",
  "checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt",
+ "legacy_fields_note": "release_tag, release_url and checksums_url above are schema 1.0 fields. They keep their original meaning and refer only to the first release, osm-data-2026-11-28. Each database below has its own release_tag and release_checksums_url; the releases list describes every release.",
  "licence": "https://opendatacommons.org/licenses/odbl/1-0/",
  "attribution": "© OpenStreetMap contributors · https://www.openstreetmap.org/copyright",
+ "releases": [
+  {
+   "tag": "osm-data-2026-11-28",
+   "url": "https://github.com/Sealeaf-Studios/map-data/releases/tag/osm-data-2026-11-28",
+   "checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt",
+   "checksums_file_in_repository": "SHA256SUMS.txt",
+   "databases": 6,
+   "data_dates": [
+    "2026-11-28"
+   ]
+  },
+  {
+   "tag": "osm-data-2026-11-28-r2",
+   "url": "https://github.com/Sealeaf-Studios/map-data/releases/tag/osm-data-2026-11-28-r2",
+   "checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt",
+   "checksums_file_in_repository": "SHA256SUMS-osm-data-2026-11-28-r2.txt",
+   "databases": 11,
+   "data_dates": [
+    "2026-11-27",
+    "2026-11-28"
+   ]
+  }
+ ],
  "snapshots": [
   {
    "snapshot_id": "osm-london-20261128-a547f8aa",
@@ -23,7 +47,9 @@
    "database_path_in_bundle": "osm-london-20261128-a547f8aa/osm-london-20261128-a547f8aa.json.gz",
    "database_bytes": 2895881,
    "database_sha256": "a547f8aa0f5eacbf8f64236c83df1f8711f02ad0bffca5f9613d3a4aa7a95b22",
-   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-london-20261128-a547f8aa/MANIFEST.json"
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-london-20261128-a547f8aa/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt"
   },
   {
    "snapshot_id": "osm-paris-20261128-15813c0c",
@@ -41,7 +67,9 @@
    "database_path_in_bundle": "osm-paris-20261128-15813c0c/osm-paris-20261128-15813c0c.json.gz",
    "database_bytes": 1846252,
    "database_sha256": "15813c0c0378aea1d1f76fe4ac8b144f247b9291f8efe668c1d6d63b948bc424",
-   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-paris-20261128-15813c0c/MANIFEST.json"
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-paris-20261128-15813c0c/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt"
   },
   {
    "snapshot_id": "osm-new-york-20261128-b59d2948",
@@ -59,7 +87,9 @@
    "database_path_in_bundle": "osm-new-york-20261128-b59d2948/osm-new-york-20261128-b59d2948.json.gz",
    "database_bytes": 3216173,
    "database_sha256": "b59d2948c7222f2bef83600cde1d2f6decf587dd718bfda1ad1fe7b04e43a1cb",
-   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-new-york-20261128-b59d2948/MANIFEST.json"
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-new-york-20261128-b59d2948/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt"
   },
   {
    "snapshot_id": "osm-edinburgh-20261128-70bd0256",
@@ -77,7 +107,9 @@
    "database_path_in_bundle": "osm-edinburgh-20261128-70bd0256/osm-edinburgh-20261128-70bd0256.json.gz",
    "database_bytes": 5335334,
    "database_sha256": "70bd025612deb758fa52408ca4292feb0846052e1484a0f994425e70ab0e6f83",
-   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-edinburgh-20261128-70bd0256/MANIFEST.json"
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-edinburgh-20261128-70bd0256/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt"
   },
   {
    "snapshot_id": "osm-manchester-20261128-d5fcbd8a",
@@ -95,7 +127,9 @@
    "database_path_in_bundle": "osm-manchester-20261128-d5fcbd8a/osm-manchester-20261128-d5fcbd8a.json.gz",
    "database_bytes": 2091433,
    "database_sha256": "d5fcbd8a2caa8abedfd3c99960a1398d7b6418d158530cc101bcc7c5d46e05f9",
-   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-manchester-20261128-d5fcbd8a/MANIFEST.json"
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-manchester-20261128-d5fcbd8a/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt"
   },
   {
    "snapshot_id": "osm-liverpool-20261128-5078376b",
@@ -113,7 +147,229 @@
    "database_path_in_bundle": "osm-liverpool-20261128-5078376b/osm-liverpool-20261128-5078376b.json.gz",
    "database_bytes": 1466379,
    "database_sha256": "5078376b064a6314f089f8b4814ca6b7b7d257720b2249859ed019e7f676b331",
-   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-liverpool-20261128-5078376b/MANIFEST.json"
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28/snapshots/osm-liverpool-20261128-5078376b/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-whitby-20261128-469aa2e6",
+   "place": "Whitby, England",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:27700",
+   "editions": [
+    "City Maps Signature, Whitby"
+   ],
+   "bundle": "osm-whitby-20261128-469aa2e6.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-whitby-20261128-469aa2e6.zip",
+   "bundle_bytes": 73882,
+   "bundle_sha256": "387493604830359441cda37269b2cc8b5c77b37ef2753b7c9fdda82ac9927889",
+   "database_file": "osm-whitby-20261128-469aa2e6.json.gz",
+   "database_path_in_bundle": "osm-whitby-20261128-469aa2e6/osm-whitby-20261128-469aa2e6.json.gz",
+   "database_bytes": 69065,
+   "database_sha256": "469aa2e6d9ed713b4ebc710bcb79899a538e2a04bdbe6b104b81f4787721aaef",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-whitby-20261128-469aa2e6/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-warrington-20261127-c0eacb7b",
+   "place": "Warrington, England",
+   "data_date": "2026-11-27",
+   "crs": "EPSG:27700",
+   "editions": [
+    "City Maps Signature, Warrington"
+   ],
+   "bundle": "osm-warrington-20261127-c0eacb7b.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-warrington-20261127-c0eacb7b.zip",
+   "bundle_bytes": 1021348,
+   "bundle_sha256": "d43cd95607990a5d88e8c515b6ccaf17c1d33780022e39576416626d7aaeb303",
+   "database_file": "osm-warrington-20261127-c0eacb7b.json.gz",
+   "database_path_in_bundle": "osm-warrington-20261127-c0eacb7b/osm-warrington-20261127-c0eacb7b.json.gz",
+   "database_bytes": 1016502,
+   "database_sha256": "c0eacb7b82f937d8d6944f2271de1b3d621c2a965fc978bbd6728efa887ad099",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-warrington-20261127-c0eacb7b/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-amsterdam-20261128-a4caf650",
+   "place": "Amsterdam, Netherlands",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32631",
+   "editions": [
+    "City Maps Signature, Amsterdam"
+   ],
+   "bundle": "osm-amsterdam-20261128-a4caf650.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-amsterdam-20261128-a4caf650.zip",
+   "bundle_bytes": 1499749,
+   "bundle_sha256": "dcb1da42b9f749b206e9d12f10502aa4a4b94af815b291268ae1a30c3f95921f",
+   "database_file": "osm-amsterdam-20261128-a4caf650.json.gz",
+   "database_path_in_bundle": "osm-amsterdam-20261128-a4caf650/osm-amsterdam-20261128-a4caf650.json.gz",
+   "database_bytes": 1494937,
+   "database_sha256": "a4caf6508cc6ef8aba4d6afaf1c67cf4cc676150b0d5480f1e2851c85197d79c",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-amsterdam-20261128-a4caf650/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-barcelona-20261128-fe4148a6",
+   "place": "Barcelona, Spain",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32631",
+   "editions": [
+    "City Maps Signature, Barcelona"
+   ],
+   "bundle": "osm-barcelona-20261128-fe4148a6.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-barcelona-20261128-fe4148a6.zip",
+   "bundle_bytes": 1363374,
+   "bundle_sha256": "c2a907df945962ad26c12b0e3a87799005a151ca5997fe86843a43ed0e0de87e",
+   "database_file": "osm-barcelona-20261128-fe4148a6.json.gz",
+   "database_path_in_bundle": "osm-barcelona-20261128-fe4148a6/osm-barcelona-20261128-fe4148a6.json.gz",
+   "database_bytes": 1358551,
+   "database_sha256": "fe4148a6937a8220658143c2b46f971a016d432fc75b234d6218443d61d5d503",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-barcelona-20261128-fe4148a6/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-boston-20261128-89082be1",
+   "place": "Boston, United States",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32619",
+   "editions": [
+    "City Maps Signature, Boston"
+   ],
+   "bundle": "osm-boston-20261128-89082be1.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-boston-20261128-89082be1.zip",
+   "bundle_bytes": 1429703,
+   "bundle_sha256": "f37548f2a823bd86f529fd3db82d1290d10a32e2415a22ef125c16100b64a496",
+   "database_file": "osm-boston-20261128-89082be1.json.gz",
+   "database_path_in_bundle": "osm-boston-20261128-89082be1/osm-boston-20261128-89082be1.json.gz",
+   "database_bytes": 1424884,
+   "database_sha256": "89082be1f5f3dc5a4d5969a946e5ed561514d7ab640bf1005ff669d622ad064a",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-boston-20261128-89082be1/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-chicago-20261128-aa08cd21",
+   "place": "Chicago, United States",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32616",
+   "editions": [
+    "City Maps Signature, Chicago"
+   ],
+   "bundle": "osm-chicago-20261128-aa08cd21.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-chicago-20261128-aa08cd21.zip",
+   "bundle_bytes": 1782438,
+   "bundle_sha256": "24f246f3cb5a90d58d720284e31e90d57e2304ead2cd98ff2df8d13224d9559f",
+   "database_file": "osm-chicago-20261128-aa08cd21.json.gz",
+   "database_path_in_bundle": "osm-chicago-20261128-aa08cd21/osm-chicago-20261128-aa08cd21.json.gz",
+   "database_bytes": 1777488,
+   "database_sha256": "aa08cd21e8ddf2e87d2f17cbbec081e68ce64dfd64cb27c98ab758289630696d",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-chicago-20261128-aa08cd21/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-dublin-20261128-9bd54411",
+   "place": "Dublin, Ireland",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32629",
+   "editions": [
+    "City Maps Signature, Dublin"
+   ],
+   "bundle": "osm-dublin-20261128-9bd54411.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-dublin-20261128-9bd54411.zip",
+   "bundle_bytes": 1110460,
+   "bundle_sha256": "079e557cbe12f01e58425f441bf506372378a23f95efa77f9cce091de24fcbc9",
+   "database_file": "osm-dublin-20261128-9bd54411.json.gz",
+   "database_path_in_bundle": "osm-dublin-20261128-9bd54411/osm-dublin-20261128-9bd54411.json.gz",
+   "database_bytes": 1105670,
+   "database_sha256": "9bd54411bec7ea7de4fe0d0946fc3bf8880625403de6ff3dcf3798c833847819",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-dublin-20261128-9bd54411/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-rome-20261128-b5096502",
+   "place": "Rome, Italy",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32633",
+   "editions": [
+    "City Maps Signature, Rome"
+   ],
+   "bundle": "osm-rome-20261128-b5096502.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-rome-20261128-b5096502.zip",
+   "bundle_bytes": 1907381,
+   "bundle_sha256": "1023be8004676afcf415523454d3ee57f57b7fbc9ffa46088702470d3017cbdf",
+   "database_file": "osm-rome-20261128-b5096502.json.gz",
+   "database_path_in_bundle": "osm-rome-20261128-b5096502/osm-rome-20261128-b5096502.json.gz",
+   "database_bytes": 1902629,
+   "database_sha256": "b50965022146aad265dff544f4b44fc4cea5eb3309e4e999af87d064e23bb03a",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-rome-20261128-b5096502/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-san-francisco-20261128-7314bf3a",
+   "place": "San Francisco, United States",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32610",
+   "editions": [
+    "City Maps Signature, San Francisco"
+   ],
+   "bundle": "osm-san-francisco-20261128-7314bf3a.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-san-francisco-20261128-7314bf3a.zip",
+   "bundle_bytes": 1002646,
+   "bundle_sha256": "b66788065d75a6ad8790495ff1ee8fa90ffae876a9641e50aeffc6c079ef49b5",
+   "database_file": "osm-san-francisco-20261128-7314bf3a.json.gz",
+   "database_path_in_bundle": "osm-san-francisco-20261128-7314bf3a/osm-san-francisco-20261128-7314bf3a.json.gz",
+   "database_bytes": 997734,
+   "database_sha256": "7314bf3a6b9dd2faa74266e54d2837729942aaee6a395dc565244935692a6926",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-san-francisco-20261128-7314bf3a/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-tokyo-20261128-36b2ca13",
+   "place": "Tokyo, Japan",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32654",
+   "editions": [
+    "City Maps Signature, Tokyo"
+   ],
+   "bundle": "osm-tokyo-20261128-36b2ca13.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-tokyo-20261128-36b2ca13.zip",
+   "bundle_bytes": 1772371,
+   "bundle_sha256": "48d667592483940f396bfc36e75fd44d4f7283e60909065d5e4d2a44679ec7d3",
+   "database_file": "osm-tokyo-20261128-36b2ca13.json.gz",
+   "database_path_in_bundle": "osm-tokyo-20261128-36b2ca13/osm-tokyo-20261128-36b2ca13.json.gz",
+   "database_bytes": 1767551,
+   "database_sha256": "36b2ca13737f6d9f9e4eaa7c224b5db9b9354d26c31fa372c635520e9467bed5",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-tokyo-20261128-36b2ca13/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
+  },
+  {
+   "snapshot_id": "osm-hollywood-20261128-eb85a587",
+   "place": "Hollywood, Los Angeles, United States",
+   "data_date": "2026-11-28",
+   "crs": "EPSG:32611",
+   "editions": [
+    "City Maps Signature, Hollywood"
+   ],
+   "bundle": "osm-hollywood-20261128-eb85a587.zip",
+   "bundle_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/osm-hollywood-20261128-eb85a587.zip",
+   "bundle_bytes": 989882,
+   "bundle_sha256": "2863925987189fbefb0bf0cdf9eea9afbe59c7629dfeb16c5cd9ffe6bce669bb",
+   "database_file": "osm-hollywood-20261128-eb85a587.json.gz",
+   "database_path_in_bundle": "osm-hollywood-20261128-eb85a587/osm-hollywood-20261128-eb85a587.json.gz",
+   "database_bytes": 985086,
+   "database_sha256": "eb85a587789b75000e273e55d4c0bd7df9ec8701a4d60ecce53de9810688e875",
+   "manifest_url": "https://raw.githubusercontent.com/Sealeaf-Studios/map-data/osm-data-2026-11-28-r2/snapshots/osm-hollywood-20261128-eb85a587/MANIFEST.json",
+   "release_tag": "osm-data-2026-11-28-r2",
+   "release_checksums_url": "https://github.com/Sealeaf-Studios/map-data/releases/download/osm-data-2026-11-28-r2/SHA256SUMS.txt"
   }
  ]
 }
